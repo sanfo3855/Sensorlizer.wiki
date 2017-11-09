@@ -7,7 +7,7 @@ Visualizzazione dei dati loggati in background e condivisione. (Logged Data)
 3. Import di dati ricevuti tramite condivisione e visualizzazione degli stessi. (Imported Data)
 
 ## Menù (Drawer laterale)
-<div style="float:left; display:inline-block; ">
+<div style="float:left; display: inline-block; ">
 <span style="float:left;width:20%">
    <img src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-150331.png" width=35% height=35%/>
 </span>
