@@ -19,6 +19,7 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
  - Settings
 
 Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
+<br><br><br><br><br><br><br>
 
 ## Sensors
 <img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=25% height=25%/>
