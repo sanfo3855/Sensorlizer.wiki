@@ -15,19 +15,19 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
  -Imported Data  
  -Settings  
 Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
-<br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 ## Sensors
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=25% height=25%/>
 Schermata di visualizazzione in tempo reale dei dati relativi ai sensori, raggruppati in Motion, Enviromental e Position Sensors. 
 Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 assi per altri un valore unico) e verranno mostrati questi dati su di un grafico in tempo reale
-<br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 
 ## Logged Data
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113157.png" width=25% height=25%/>
 Schermata di visualizzazione dei dati registrati in background visualizzati tramite grafico per ogni sensore
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 
 ## Imported Data
