@@ -18,3 +18,9 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
  
  - Settings
 
+Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
+
+## Sensors
+<img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=35% height=35%/>
+Schermata di visualizazzione in tempo reale dei dati relativi ai sensori, raggruppati in Motion, Enviromental e Position Sensors. 
+Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 assi per altri un valore unico) e verranno mostrati questi dati su di un grafico in tempo reale
