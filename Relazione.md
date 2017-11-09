@@ -10,9 +10,11 @@ Visualizzazione dei dati loggati in background e condivisione. (Logged Data)
    <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-150331.png" width=35% height=35%/>
 Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 voci:
 
-<ul>
- <li>Sensors</li>
- <li>Logged Data</li>
- <li>Imported Data</li>
- <li>Settings</li>
-</ul>
+- Sensors
+
+- Logged Data
+
+- Imported Data
+
+- Settings
+
