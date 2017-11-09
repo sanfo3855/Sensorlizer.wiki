@@ -30,6 +30,6 @@ Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 a
 ## Logged Data
 <img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113157.png" width=25% height=25%/>
 Schermata di visualizzazione dei dati registrati in background visualizzati tramite grafico per ogni sensore
-<br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br>
 
 ## Imported Data
