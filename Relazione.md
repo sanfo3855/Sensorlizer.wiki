@@ -26,8 +26,17 @@ Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 a
 
 ## Logged Data
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113157.png" width=25% height=25%/>
-Schermata di visualizzazione dei dati registrati in background visualizzati tramite grafico per ogni sensore
+Schermata di visualizzazione dei dati registrati in background visualizzati tramite grafico per ogni sensore.  
+In basso a destra è presente un tasto per condividere i dati loggati dall'app tramite le principali app di file sharing
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 
 ## Imported Data
+<img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113214.png" width=25% height=25%/>
+Schermata per scegliere e visualizzare dati ricevuti tramite condivisione e importati nell'app, selezionabili dal menù a tendina in ordine di data di importazione.  
+In basso a destra è presente un tasto per importare un nuovo file tramite le principali app di file browsing e cloud.
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+## Settings
+<img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113225.png" width=25% height=25%/>
+Schermata per abilitare o disabilitare il log in background dei dati dei sensori, cambiare la frequenza di logging e resettare i dati salvati fino ad ora
