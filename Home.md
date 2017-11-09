@@ -1,0 +1,11 @@
+# Sensorlizer Relazione
+Sensorlizer un'app sviluppata per Android > API 25 (7.0 Nougat).  
+Può essere sfruttata in 3 modi:
+1. Visualizzazione dati in tempo reale dei principali sensori presenti sul telefono (Sensors)
+2. Attivazione di logging in background (con una frequenza settabile) dei dati relativi ai sensori (Settings)  
+Visualizzazione dei dati loggati in background e condivisione. (Logged Data)
+3. Import di dati ricevuti tramite condivisione e visualizzazione degli stessi. (Imported Data)
+
+## Menù (Drawer laterale)
+
+Per accedere alle varie schermate è presente un menù (drawer laterale)
