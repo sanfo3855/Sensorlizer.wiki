@@ -7,7 +7,7 @@ Visualizzazione dei dati loggati in background e condivisione. (Logged Data)
 3. Import di dati ricevuti tramite condivisione e visualizzazione degli stessi. (Imported Data)
 
 ## Menù (Drawer laterale)
-<img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-150331.png" width=35% height=35%/>
+<img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-150331.png" width=30% height=30%/>
 Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 voci:
 
  - Sensors
@@ -21,6 +21,6 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
 Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
 
 ## Sensors
-<img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=35% height=35%/>
+<img align="right" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=30% height=30%/>
 Schermata di visualizazzione in tempo reale dei dati relativi ai sensori, raggruppati in Motion, Enviromental e Position Sensors. 
 Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 assi per altri un valore unico) e verranno mostrati questi dati su di un grafico in tempo reale
