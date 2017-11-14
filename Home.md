@@ -21,7 +21,7 @@ All'avvio dell'app ci si troverà nella schermata Sensors
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113149.png" width=25% height=25%/>
 Schermata di visualizazzione in tempo reale dei dati relativi ai sensori, raggruppati in Motion, Enviromental e Position Sensors. 
 Per ogni sensore saranno visualizzati tutti i valori (per alcuni relativi ai 3 assi per altri un valore unico) e verranno mostrati questi dati su di un grafico in tempo reale. Inoltre sarà posibile selezionare quale valori vogliamo salvare durante la fase di background logging.
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br>
 
 ### Menù (Drawer laterale)
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-150331.png" width=25% height=25%/>
