@@ -31,15 +31,14 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
  -Imported Data  
  -Settings  
 Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
-<br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br>
 
 
 ### Logged Data
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113157.png" width=25% height=25%/>
 Schermata di visualizzazione dei dati registrati in background visualizzati tramite grafico per ogni sensore.  
 In basso a destra è presente un tasto per condividere i dati loggati dall'app tramite le principali app di file sharing
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
+<br><br><br><br><br><br><br><br><br>
 
 ### Imported Data
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113214.png" width=25% height=25%/>
