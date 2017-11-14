@@ -49,7 +49,7 @@ In basso a destra è presente un tasto per importare un nuovo file tramite le pr
 ### Settings
 <img align="left" src="https://github.com/sanfo3855/Sensorlizer/blob/master/Wiki-Images/Screenshot_20171109-113225.png" width=25% height=25%/>
 Schermata per abilitare o disabilitare il log in background dei dati dei sensori, cambiare la frequenza di logging e resettare i dati salvati fino ad ora
-<br><br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br>
 
 ## Scelte progettuali
 E' stato applicato MVC sviluppando il controller in Java (nonostate il recente supportp per Kotlin) e la View in XML. Come Model sono state sfruttate le api di Android relativi a SensorManager e Sensori. Oltre alle activity visualizzabili dall'app è presente una foreground activity che si occupa di loggare i sensori (solo Java); per ottimizzare il consumo della batteria durante il logging si è pensato di utilizzare l'AlarmManager e settare un wakeup dell'activity alla frequenza desiderata.
