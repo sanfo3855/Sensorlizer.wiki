@@ -31,7 +31,7 @@ Per accedere alle varie schermate è presente un menù (drawer laterale) con 4 v
  -Imported Data  
  -Settings  
 Si può accedere a Setting anche dal 3-dot menù nell'angolo a sinistra
-<br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br>
 
 
 ### Logged Data
